@@ -1,12 +1,5 @@
-የእነዋሪ ከተማ አስተዳደር — ድረ-ገጽ
+ENEWARI CITY ADMINISTRATION WEBSITE
 
-ይህ ZIP የድረ-ገጹን ፋይል፣ የቢሮ ፎቶና ኦፊሴላዊ ሎጎ ይዟል።
+Upload index.html, logo.webp, and office.webp to the ROOT of your GitHub repository (same level as README.md). Replace the existing files when prompted, then commit changes. GitHub Pages should remain set to Deploy from branch: main / (root).
 
-GitHub Pages ላይ ለመጫን (Android):
-1. ZIP ፋይሉን በስልክዎ ያውርዱና Extract/Unzip ያድርጉት።
-2. GitHub repository ውስጥ Upload files ይጫኑ።
-3. index.html እና assets ፎልደሩን (logo.webp እና office.webp የያዘውን) ከውስጥ ይምረጡ።
-4. ፋይሎቹ በ repository ዋና ደረጃ (root) ላይ እንዲገቡ ያረጋግጡ፤ ከዚያ Commit changes ይጫኑ።
-5. Settings > Pages > Build and deployment ውስጥ Deploy from a branch ይምረጡ፤ Branch: main, Folder: /(root) አድርገው Save ይጫኑ።
-
-የግል መረጃዎችን ወይም የመግቢያ ይለፍ ቃልን በድረ-ገጹ ፋይሎች ውስጥ አያስገቡ።
+This is a responsive static website. Navigation links scroll to the matching sections. Contact details shown are from the supplied design reference.
